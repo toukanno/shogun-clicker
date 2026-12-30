@@ -19,3 +19,11 @@ open index.html
 
 - ブラウザだけで完結する将軍クリッカーアプリ
 - データはlocalStorageに保存（該当する場合）
+
+## デモ
+
+https://toukanno.github.io/shogun-clicker/
+
+## ライセンス
+
+[MIT License](LICENSE)
